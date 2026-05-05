@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local data and large outputs
+data/
+datasets/
+raw/
+processed/
+outputs/
+runs/
+checkpoints/
+models/
+*.pt
+*.pth
+*.ckpt
+*.pkl
+
+# Generated crops and images
+out_scale*/
+*.jpg
+*.jpeg
+*.png
+*.tif
+*.tiff
+
+# Keep selected figures if intentionally added later
+!results/.gitkeep
+!docs/*.png
+!docs/*.jpg
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
