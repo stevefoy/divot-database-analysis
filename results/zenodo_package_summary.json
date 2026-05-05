@@ -1,0 +1,19 @@
+{
+  "created_utc": "2026-05-05T15:13:19.996296+00:00",
+  "source_root": "D:\\datasets\\Divots_Simon\\Analysis_FID_SSIM_PSNR",
+  "archive_count": 9,
+  "image_count": 32186,
+  "package_files": [
+    "divots_simon_out_scale0.2.zip",
+    "divots_simon_out_scale0.3.zip",
+    "divots_simon_out_scale0.4.zip",
+    "divots_simon_out_scale0.5.zip",
+    "divots_simon_out_scale0.6.zip",
+    "divots_simon_out_scale0.7.zip",
+    "divots_simon_out_scale0.8.zip",
+    "divots_simon_out_scale0.9.zip",
+    "divots_simon_out_scale1.0.zip",
+    "manifest.csv",
+    "SHA256SUMS.txt"
+  ]
+}

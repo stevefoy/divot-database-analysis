@@ -20,6 +20,12 @@ outputs/
 runs/
 checkpoints/
 models/
+downloads/
+zenodo_package/
+zenodo_upload_receipt*.json
+*.zip
+*.tar
+*.tar.gz
 *.pt
 *.pth
 *.ckpt

@@ -90,3 +90,34 @@ The initial inventory has been generated and contains 32,186 image records.
 3. Add metric scripts for FID, SSIM, and PSNR.
 4. Save summary CSVs and review figures under `results`.
 5. Keep large images on `D:\datasets` and reference them by path in documentation.
+
+## Zenodo Dataset Archive
+
+The repository now includes a simple Zenodo workflow:
+
+```text
+docs\zenodo_workflow.md
+scripts\package_for_zenodo.py
+scripts\upload_to_zenodo.py
+scripts\download_zenodo_record.py
+metadata\zenodo_dataset_metadata.json
+```
+
+Package the local dataset into ZIP files:
+
+```powershell
+python scripts\package_for_zenodo.py --root "D:\datasets\Divots_Simon\Analysis_FID_SSIM_PSNR" --out "D:\datasets\Divots_Simon\zenodo_package"
+```
+
+Upload after setting a Zenodo token:
+
+```powershell
+$env:ZENODO_TOKEN = "paste-token-here"
+python scripts\upload_to_zenodo.py --package "D:\datasets\Divots_Simon\zenodo_package" --metadata metadata\zenodo_dataset_metadata.json --receipt zenodo_upload_receipt.json
+```
+
+Download a published record later:
+
+```powershell
+python scripts\download_zenodo_record.py --record "https://zenodo.org/records/RECORD_ID" --out "D:\datasets\Divots_Simon\downloaded_from_zenodo" --extract
+```

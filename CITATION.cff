@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: "Divot Database Analysis"
+message: "If you use this analysis code or dataset workflow, please cite the archived release and the associated Zenodo dataset record."
+type: software
+authors:
+  - family-names: Foy
+    given-names: Stephen
+repository-code: "https://github.com/stevefoy/divot-database-analysis"
+license: MIT

@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "title": "Divots Simon generated crop dataset for turfgrass analysis",
+    "upload_type": "dataset",
+    "publication_date": "2026-05-05",
+    "version": "1.0.0",
+    "description": "Generated scale-specific crop images from the Divots Simon turfgrass image database. The dataset is intended for reproducible image-quality and anomaly-analysis experiments. Large image files are archived in Zenodo; analysis code is maintained at https://github.com/stevefoy/divot-database-analysis.",
+    "creators": [
+      {
+        "name": "Foy, Stephen"
+      }
+    ],
+    "keywords": [
+      "turfgrass",
+      "divots",
+      "image analysis",
+      "FID",
+      "SSIM",
+      "PSNR",
+      "dataset"
+    ],
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/stevefoy/divot-database-analysis",
+        "relation": "isSupplementedBy",
+        "resource_type": "software"
+      }
+    ]
+  }
+}
